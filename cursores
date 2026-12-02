@@ -1,0 +1,18 @@
+CREATE PROCEDURE listarproducto
+BEGIN
+  DECLARE RecorrerRecurso CURSOR
+    SELECT nombre FROM prodctos 
+    @nombre VARCHAR(50)
+    OPEN RecorrerRecurso ;
+      FETCH NEXT FROM RecorrerRecurso INTO @nombre
+        BEGIN
+          DECLARE CONTINUE HANDLER FOR
+          WHILE loop
+            BEGIN
+            
+            END ;
+          END WHILE ;
+        END
+    CLOSE RecorrerRecurso ;
+  DEALLOCATE RecorrerRecurso
+END ;
